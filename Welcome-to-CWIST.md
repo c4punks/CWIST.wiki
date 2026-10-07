@@ -1,5 +1,5 @@
-welcome to the CWIST wiki.
+Welcome to the CWIST wiki.
 
-CWIST is a full-featured C framework for fast prototyping.
+CWIST is a C17 web framework and application server. The wiki starts at [Home](Home).
 
-Please enjoy this framework, and report me if you find a good issue.
+Please report anything you find through [GitHub issues](https://github.com/c4punks/CWIST/issues) or [Discord](https://discord.gg/6F8HDmNAPg).

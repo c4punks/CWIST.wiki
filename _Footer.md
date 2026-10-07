@@ -1,0 +1,1 @@
+CWIST wiki, written against the `dev` branch of [c4punks/CWIST](https://github.com/c4punks/CWIST). Pages marked "Source:" are generated from files under `docs/`; fix those in the repository. Questions: [Discord](https://discord.gg/6F8HDmNAPg).
